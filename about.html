@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About | IntelliCode Solutions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <script defer src="/assets/js/main.js"></script>
+  <style>
+    /* About section layout */
+    .about-wrapper {
+      display: flex;
+      align-items: flex-start;
+      gap: 2rem;
+      margin-top: 3rem;
+      flex-wrap: wrap;
+    }
+    .about-wrapper .about-image {
+      flex: 1 1 40%;
+    }
+    .about-wrapper .about-image img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .about-wrapper .about-content {
+      flex: 1 1 55%;
+    }
+    .about-wrapper .about-content h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .about-wrapper .about-content p {
+      margin-bottom: 1rem;
+      line-height: 1.6;
+    }
+    /* CTA button styling */
+    .btn-cta {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      background-color: #007bff;
+      color: #fff;
+      font-weight: 600;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+      margin-top: 1rem;
+    }
+    .btn-cta:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="/index.html" class="logo-row">
+      <img src="/assets/img/logo.svg" class="logo" alt="IntelliCode Solutions">
+    </a>
+    <nav class="nav-links" id="nav">
+      <a href="/index.html">Home</a>
+      <a href="/about.html" class="active">About</a>
+      <a href="/services.html">Services</a>
+      <a href="/industries.html">Industries</a>
+      <a href="/solutions.html">Solutions</a>
+      <a href="/contact.html" class="btn btn-primary">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-controls="nav" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main class="container page">
+  <div class="about-wrapper">
+    <!-- Left Side: Image -->
+    <div class="about-image">
+      <img src="/assets/img/about-us.jpg" alt="IntelliCode Solutions Team">
+    </div>
+
+    <!-- Right Side: Content -->
+    <div class="about-content">
+      <h1>About Us</h1>
+      <p>
+        At <strong>IntelliCode Solutions</strong>, we are dedicated to providing dependable IT services and 
+        advanced networking solutions that empower businesses and individuals to thrive in today’s 
+        digital landscape. Our mission is to bridge the gap between technology and productivity by 
+        delivering solutions that are innovative, secure, and tailored to your unique needs.
+      </p>
+      <p>
+        With years of industry experience, our team of experts brings together deep technical knowledge 
+        and practical problem-solving skills to ensure that your IT systems are reliable, efficient, 
+        and future-ready. Whether it’s <em>IT support, system integration, cloud services, cybersecurity, 
+        or network infrastructure</em>, we work tirelessly to deliver results that drive growth and stability.
+      </p>
+      <p>
+        We believe that technology should not be a barrier, but a tool that fuels success. That’s why we 
+        focus on creating customized strategies that align with your goals, streamline operations, and 
+        safeguard your digital assets.
+      </p>
+      <p>
+        At IntelliCode Solutions, our commitment goes beyond just fixing problems — we strive to build 
+        long-term partnerships, offering guidance, support, and innovation at every stage of your journey.
+      </p>
+      <p><strong>Your success is our priority.</strong></p>
+
+      <!-- CTA Button -->
+      <a href="/contact.html" class="btn-cta">Get in Touch</a>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h4><a href="index.html">IntelliCode Solutions</a></h4>
+      <p>Professional IT Services & Networking Solutions for enterprises, NGOs, and SMEs.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="/services.html">Services</a></li>
+        <li><a href="/solutions.html">Solutions</a></li>
+        <li><a href="/industries.html">Industries</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>Email: <a href="mailto:intellicodesolutions@gmail.com">intellicodesolutions@gmail.com</a></li>
+        <li>Phone: <a href="tel:+211922660280">+211 922 660 280</a></li>
+        <li>Juba, South Sudan</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copyright">
+    <small>© 2025 <strong>IntelliCode Solutions</strong>. All rights reserved.</small>
+  </div>
+</footer>
+</body>
+</html>
